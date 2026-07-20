@@ -1,0 +1,6 @@
+anthropic
+streamlit
+pymongo
+qrcode
+python-docx
+pypdf
